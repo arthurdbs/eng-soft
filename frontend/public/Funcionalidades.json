@@ -1,12 +1,1 @@
-[
-   {
-    "codFuncionalidade": 1,
-    "label": "Cadastrar Usuário",
-    "rota": "CadastrarUsuario"
-  },  
-  {
-    "codFuncionalidade": 2,
-    "label": "Cadastrar Cargos",
-    "rota": "CadastrarCargo"
-  } 
-]
+[ { "codFuncionalidade": 1, "label": "Cadastrar Usuário", "rota": "CadastrarUsuario" }, { "codFuncionalidade": 2, "label": "Cadastrar Cargos", "rota": "CadastrarCargo" }, { "codFuncionalidade": 3, "label": "Autorizar RM", "rota": "AutorizarRM" }, { "codFuncionalidade": 4, "label": "Aceitar Ordem de Compra", "rota": "AceitarOrdemCompra" } ]
